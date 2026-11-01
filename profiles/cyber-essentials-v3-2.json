@@ -1,0 +1,42 @@
+{
+  "profile": {
+    "uuid": "b9ccccc1-e43f-580f-8a77-76807766847d",
+    "metadata": {
+      "title": "Use cases mapped to NCSC Cyber Essentials v3.2 (five technical controls)",
+      "last-modified": "2026-10-31T00:00:00Z",
+      "version": "0.1.0",
+      "oscal-version": "1.1.2"
+    },
+    "imports": [
+      {
+        "href": "../catalogs/program-use-case-catalog.json",
+        "include-controls": [
+          {
+            "with-ids": [
+              "ast-01",
+              "ast-02",
+              "ast-03",
+              "iam-01",
+              "iam-02",
+              "iam-03",
+              "iam-04",
+              "end-01",
+              "end-02",
+              "end-03",
+              "vul-01",
+              "vul-02",
+              "vul-03",
+              "vul-04",
+              "tpr-02",
+              "aud-03",
+              "aud-04"
+            ]
+          }
+        ]
+      }
+    ],
+    "merge": {
+      "as-is": true
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "frameworks": [
+    {
+      "id": "iso-27001-2022",
+      "title": "ISO/IEC 27001:2022 Annex A"
+    },
+    {
+      "id": "soc2-tsc-2017",
+      "title": "AICPA SOC 2 Trust Services Criteria (2017, 2022 points of focus)"
+    },
+    {
+      "id": "cyber-essentials-v3-2",
+      "title": "NCSC Cyber Essentials v3.2 (five technical controls)"
+    },
+    {
+      "id": "nist-csf-2-0",
+      "title": "NIST Cybersecurity Framework 2.0"
+    },
+    {
+      "id": "nist-sp-800-53-r5",
+      "title": "NIST SP 800-53 Rev 5"
+    },
+    {
+      "id": "cis-controls-v8-1",
+      "title": "CIS Critical Security Controls v8.1"
+    },
+    {
+      "id": "hipaa-security-rule",
+      "title": "HIPAA Security Rule, 45 CFR Part 164 Subpart C (and Subpart D for breach notification)"
+    },
+    {
+      "id": "data-protection-overlay",
+      "title": "Data-protection overlay: UK GDPR, POPIA (South Africa), NDPA 2023 (Nigeria), Kenya DPA 2019"
+    }
+  ],
+  "cyber_essentials_controls": {
+    "FW": "Firewalls",
+    "SC": "Secure configuration",
+    "AC": "User access control",
+    "MP": "Malware protection",
+    "SU": "Security update management"
+  }
+}

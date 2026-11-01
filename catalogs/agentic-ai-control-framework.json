@@ -1,0 +1,2585 @@
+{
+  "catalog": {
+    "uuid": "8750b5e8-8675-5b6c-aef9-21101eca89dd",
+    "metadata": {
+      "title": "Agentic AI Control Framework (ACF) v0.1",
+      "last-modified": "2026-10-31T00:00:00Z",
+      "version": "0.1.0",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "crosswalk-frameworks",
+          "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+          "value": "iso-iec-42001-2023, nist-ai-rmf-1-0, related"
+        }
+      ],
+      "remarks": "Controls for autonomous and semi-autonomous AI agents, structured on ISO/IEC 42001:2023 (clauses and Annex A) and NIST AI RMF 1.0 (Govern, Map, Measure, Manage). Levels: Baseline applies to any agent; Elevated to agents with write or action authority; Critical to agents acting on production or client systems or affecting people. Framework texts are referenced, not reproduced."
+    },
+    "groups": [
+      {
+        "id": "acf-gov",
+        "class": "acf-domain",
+        "title": "Governance and accountability",
+        "parts": [
+          {
+            "id": "acf-gov_ov",
+            "name": "overview",
+            "prose": "Who owns the agent, under what policy, and how the organization decides an agent may exist at all."
+          }
+        ],
+        "controls": [
+          {
+            "id": "acf-gov-01",
+            "class": "agentic-control",
+            "title": "AI agent policy",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-GOV-01"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.2.2, A.2.3, A.2.4"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "cl. 5.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "GOVERN 1.1, 1.2, 1.3"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "ISO 27001 5.1"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 PL-1"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-gov-01_stmt",
+                "name": "statement",
+                "prose": "The organization maintains a policy for AI agents that states permitted purposes, prohibited actions, the autonomy levels it recognizes, and the approval authority for each level. The policy is reviewed at least annually and after any agent incident."
+              },
+              {
+                "id": "acf-gov-01_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Approved policy with version and review record; autonomy level definitions; approval matrix."
+              }
+            ]
+          },
+          {
+            "id": "acf-gov-02",
+            "class": "agentic-control",
+            "title": "Named accountable owner per agent",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-GOV-02"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.3.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "cl. 5.3"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "GOVERN 2.1, 2.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 PM-2"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-gov-02_stmt",
+                "name": "statement",
+                "prose": "Each agent has a named accountable owner and a named technical operator. The owner approves scope, accepts residual risk and is the escalation point for incidents."
+              },
+              {
+                "id": "acf-gov-02_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Agent register entry naming owner and operator; signed risk acceptance."
+              }
+            ]
+          },
+          {
+            "id": "acf-gov-03",
+            "class": "agentic-control",
+            "title": "Agent risk appetite and tiering",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-GOV-03"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.5.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "cl. 6.1.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "GOVERN 1.4"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MAP 1.5, 5.1"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-gov-03_stmt",
+                "name": "statement",
+                "prose": "The organization defines agent tiers by the harm an agent could cause (read-only; writes to internal systems; actions on production or client systems; actions affecting people) and sets the minimum controls for each tier."
+              },
+              {
+                "id": "acf-gov-03_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Tiering standard; mapping of every registered agent to a tier."
+              }
+            ]
+          },
+          {
+            "id": "acf-gov-04",
+            "class": "agentic-control",
+            "title": "Reporting of concerns",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-GOV-04"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.3.3"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "GOVERN 4.3, 5.1"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-gov-04_stmt",
+                "name": "statement",
+                "prose": "Staff, clients and contractors can report concerns about an agent's behavior without fear of reprisal, through a channel that reaches the owner within one business day."
+              },
+              {
+                "id": "acf-gov-04_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Channel documented and tested; log of concerns raised and outcomes."
+              }
+            ]
+          },
+          {
+            "id": "acf-gov-05",
+            "class": "agentic-control",
+            "title": "Decommissioning",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-GOV-05"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.6.2.6"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "cl. 8.1"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "GOVERN 1.7"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 AC-2, PS-4"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-gov-05_stmt",
+                "name": "statement",
+                "prose": "An agent is retired through a defined process: credentials revoked, tool grants removed, logs preserved for the retention period, register entry closed."
+              },
+              {
+                "id": "acf-gov-05_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Decommissioning checklist completed per retired agent; revocation evidence."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acf-reg",
+        "class": "acf-domain",
+        "title": "Agent inventory and intended use",
+        "parts": [
+          {
+            "id": "acf-reg_ov",
+            "name": "overview",
+            "prose": "Every agent is registered before it runs, with its purpose, scope, autonomy level and owner."
+          }
+        ],
+        "controls": [
+          {
+            "id": "acf-reg-01",
+            "class": "agentic-control",
+            "title": "Agent register",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-REG-01"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.4.2, A.6.2.7, A.9.4"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MAP 1.1, 1.2, 1.6, 2.1"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "ISO 27001 5.9"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 CM-8, CM-10, CM-11"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-reg-01_stmt",
+                "name": "statement",
+                "prose": "Every agent, including personal and trial agents used for organizational work, is registered before first use with purpose, owner, tier, model and provider, tools and data it may reach, and the environments it runs in. Unregistered agents are treated as shadow IT."
+              },
+              {
+                "id": "acf-reg-01_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Register with the fields above; periodic discovery reconciliation (endpoint, SaaS, cloud) against the register."
+              }
+            ]
+          },
+          {
+            "id": "acf-reg-02",
+            "class": "agentic-control",
+            "title": "Intended use and prohibited use statement",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-REG-02"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.9.3, A.9.4, A.6.1.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MAP 1.1, 2.1, 2.2"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-reg-02_stmt",
+                "name": "statement",
+                "prose": "Each agent's register entry states what it is for, what it must never do, and the conditions under which it must stop and hand off to a person."
+              },
+              {
+                "id": "acf-reg-02_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Intended-use statement signed by the owner; prohibited-use list enforced in the agent's instructions and tool policy."
+              }
+            ]
+          },
+          {
+            "id": "acf-reg-03",
+            "class": "agentic-control",
+            "title": "Environment and client sanction",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-REG-03"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Critical"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.10.2, A.10.4, A.9.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "GOVERN 6.1"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MAP 4.1"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "ISO 27001 5.20"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 SA-9, PS-7"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-reg-03_stmt",
+                "name": "statement",
+                "prose": "An agent may run in a production environment, or in any environment belonging to a client, only with written sanction from the environment owner that names the agent, its identity, its scope and its operator. Personal agents are never sanctioned for client environments."
+              },
+              {
+                "id": "acf-reg-03_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Sanction record per environment; client sanction letter or contract clause; register field linking agent to sanctioned environments."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acf-idn",
+        "class": "acf-domain",
+        "title": "Identity and credentials",
+        "parts": [
+          {
+            "id": "acf-idn_ov",
+            "name": "overview",
+            "prose": "Agents act under their own identity, never a person's, with credentials that can be scoped, rotated and revoked."
+          }
+        ],
+        "controls": [
+          {
+            "id": "acf-idn-01",
+            "class": "agentic-control",
+            "title": "Dedicated non-human identity",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-IDN-01"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.4.5, A.6.2.3"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 2.7"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MANAGE 2.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 IA-2, IA-5, IA-9"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "ISO 27001 5.16"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-idn-01_stmt",
+                "name": "statement",
+                "prose": "Each agent authenticates with its own identity (service principal, workload identity or service account). An agent never uses a person's credentials, session, token or browser profile."
+              },
+              {
+                "id": "acf-idn-01_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Identity provider record per agent; detective rule for human credentials used from agent runtimes."
+              }
+            ]
+          },
+          {
+            "id": "acf-idn-02",
+            "class": "agentic-control",
+            "title": "Scoped, short-lived credentials",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-IDN-02"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.4.5"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 2.7"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MANAGE 2.4"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 IA-5(1), AC-2(2), AC-2(3)"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-idn-02_stmt",
+                "name": "statement",
+                "prose": "Agent credentials are scoped to the registered tools and data, expire within a defined period, are rotated automatically and can be revoked by the operator in minutes."
+              },
+              {
+                "id": "acf-idn-02_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Credential inventory with scopes and expiry; rotation logs; revocation drill result."
+              }
+            ]
+          },
+          {
+            "id": "acf-idn-03",
+            "class": "agentic-control",
+            "title": "No standing administrative rights",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-IDN-03"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Elevated"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.9.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "GOVERN 1.4"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MANAGE 2.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 AC-6, AC-6(1), AC-6(5), AC-2(7)"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-idn-03_stmt",
+                "name": "statement",
+                "prose": "Agents hold no standing administrative or privileged roles. Where an action needs elevation, it is granted just-in-time for that action, logged, and withdrawn automatically."
+              },
+              {
+                "id": "acf-idn-03_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Privileged role membership review showing no agent identities; JIT elevation logs."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acf-aut",
+        "class": "acf-domain",
+        "title": "Action authority and least privilege",
+        "parts": [
+          {
+            "id": "acf-aut_ov",
+            "name": "overview",
+            "prose": "What an agent may do is decided per action class, enforced technically, and reviewed."
+          }
+        ],
+        "controls": [
+          {
+            "id": "acf-aut-01",
+            "class": "agentic-control",
+            "title": "Action authority matrix",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-AUT-01"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.9.2, A.6.2.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "GOVERN 1.4"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MAP 3.5"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MANAGE 2.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 AC-3, AC-6"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "ISO 27001 8.2"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-aut-01_stmt",
+                "name": "statement",
+                "prose": "For each agent, an authority matrix lists action classes (read, recommend, write to a ticket, change a configuration, contain a device, disable an account, send a message externally, spend money) and states for each whether the agent may act alone, act with a person's approval, or never act. The matrix is approved by the owner and the environment owner."
+              },
+              {
+                "id": "acf-aut-01_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Approved matrix per agent; technical enforcement mapping (tool allow-list, policy engine) that matches it."
+              }
+            ]
+          },
+          {
+            "id": "acf-aut-02",
+            "class": "agentic-control",
+            "title": "Technical enforcement of authority",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-AUT-02"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Elevated"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.6.2.3, A.6.2.5"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 2.6, 2.7"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MANAGE 2.4"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 AC-3(11), CM-5, CM-7"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-aut-02_stmt",
+                "name": "statement",
+                "prose": "Authority is enforced by the platform (tool allow-lists, scoped credentials, policy checks), not by the agent's instructions alone. An agent cannot expand its own authority, grant itself tools, or modify its own policy."
+              },
+              {
+                "id": "acf-aut-02_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Configuration evidence; negative test showing a blocked out-of-scope action; code review of the tool layer."
+              }
+            ]
+          },
+          {
+            "id": "acf-aut-03",
+            "class": "agentic-control",
+            "title": "Two-person rule for irreversible or high-impact actions",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-AUT-03"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Critical"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.9.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MAP 3.5"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MANAGE 2.4"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 AC-3(2)"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-aut-03_stmt",
+                "name": "statement",
+                "prose": "Actions that are irreversible, affect production or client systems, affect a person's access or employment, or communicate externally require approval by a named person who is not the agent's operator, before execution."
+              },
+              {
+                "id": "acf-aut-03_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Approval workflow logs; list of action classes under the rule."
+              }
+            ]
+          },
+          {
+            "id": "acf-aut-04",
+            "class": "agentic-control",
+            "title": "Rate, blast-radius and spend limits",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-AUT-04"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Elevated"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.6.2.6"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 2.6"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MANAGE 2.3"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-aut-04_stmt",
+                "name": "statement",
+                "prose": "Each agent has enforced limits on actions per period, number of targets per action, and cost or spend, sized to its intended use; exceeding a limit pauses the agent and alerts the operator."
+              },
+              {
+                "id": "acf-aut-04_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Limit configuration; alert history; test of the pause behavior."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acf-hum",
+        "class": "acf-domain",
+        "title": "Human oversight",
+        "parts": [
+          {
+            "id": "acf-hum_ov",
+            "name": "overview",
+            "prose": "Where a person must approve, where a person may interrupt, and how a person stays competent to judge the agent."
+          }
+        ],
+        "controls": [
+          {
+            "id": "acf-hum-01",
+            "class": "agentic-control",
+            "title": "Human-in-the-loop design per tier",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-HUM-01"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.6.1.3, A.9.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "GOVERN 3.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MAP 3.5"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MANAGE 2.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "NIST AI 600-1 (human-AI configuration)"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-hum-01_stmt",
+                "name": "statement",
+                "prose": "The design of each agent states, per action class, whether a person approves before, reviews after, or is only informed, consistent with the agent's tier. The default for a new agent is approve-before until evaluation evidence supports less."
+              },
+              {
+                "id": "acf-hum-01_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Design record; tier-to-oversight mapping; evaluation evidence cited for any relaxation."
+              }
+            ]
+          },
+          {
+            "id": "acf-hum-02",
+            "class": "agentic-control",
+            "title": "Interrupt and override",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-HUM-02"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.6.2.6"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MANAGE 2.4"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-hum-02_stmt",
+                "name": "statement",
+                "prose": "A named person can interrupt any agent run, reject a proposed action, and reverse a completed action where reversal is possible, from a channel that works even when the agent's own interface does not."
+              },
+              {
+                "id": "acf-hum-02_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Interrupt procedure; drill record with time to stop."
+              }
+            ]
+          },
+          {
+            "id": "acf-hum-03",
+            "class": "agentic-control",
+            "title": "Operator competence and attention",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-HUM-03"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Elevated"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.4.6"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "cl. 7.2, 7.3"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "GOVERN 2.2, 4.1"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MAP 3.4"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-hum-03_stmt",
+                "name": "statement",
+                "prose": "Operators and approvers are trained on the agent's failure modes and on recognizing automation bias; approval queues are sized so that reviewers can read what they approve, and approval rates and times are monitored."
+              },
+              {
+                "id": "acf-hum-03_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Training record; queue metrics (volume per reviewer, median review time, approval rate)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acf-bnd",
+        "class": "acf-domain",
+        "title": "Tool, data and network boundaries",
+        "parts": [
+          {
+            "id": "acf-bnd_ov",
+            "name": "overview",
+            "prose": "The agent's reach into tools, data and the internet is explicit, minimal and monitored."
+          }
+        ],
+        "controls": [
+          {
+            "id": "acf-bnd-01",
+            "class": "agentic-control",
+            "title": "Tool allow-list",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-BND-01"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.4.4, A.6.2.3"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MAP 2.1"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 2.7"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 CM-7(5)"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-bnd-01_stmt",
+                "name": "statement",
+                "prose": "An agent may call only tools on its approved list; each tool is registered with its capabilities, data access and side effects. Adding a tool is a change under ACF-CHG-01."
+              },
+              {
+                "id": "acf-bnd-01_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Tool registry per agent; runtime configuration matching it."
+              }
+            ]
+          },
+          {
+            "id": "acf-bnd-02",
+            "class": "agentic-control",
+            "title": "Data access boundaries",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-BND-02"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.7.2, A.7.3, A.7.5"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MAP 2.1"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 2.10"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "ISO 27001 5.12, 8.3"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 AC-3, PT-2"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-bnd-02_stmt",
+                "name": "statement",
+                "prose": "Data the agent can read and write is limited to what its intended use needs, classified, and recorded in the register; access to personal data, client data or secrets requires the owner's explicit approval and the impact assessment in ACF-IMP-01."
+              },
+              {
+                "id": "acf-bnd-02_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Data access list per agent; classification tags; approval records."
+              }
+            ]
+          },
+          {
+            "id": "acf-bnd-03",
+            "class": "agentic-control",
+            "title": "Egress control",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-BND-03"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Elevated"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.6.2.5"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 2.7"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MANAGE 2.3"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 SC-7, SC-7(5)"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "CIS 4.4, 13.10"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-bnd-03_stmt",
+                "name": "statement",
+                "prose": "Network egress from agent runtimes is restricted to approved destinations; agents do not browse or fetch from arbitrary URLs, install packages or plugins from unvetted sources, or send data to unregistered services. Egress is logged."
+              },
+              {
+                "id": "acf-bnd-03_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Egress policy and logs; denied-destination alerts."
+              }
+            ]
+          },
+          {
+            "id": "acf-bnd-04",
+            "class": "agentic-control",
+            "title": "Secrets handling",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-BND-04"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.7.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 2.7"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 IA-5(7), SC-12"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-bnd-04_stmt",
+                "name": "statement",
+                "prose": "Secrets are provided to agents through a vault or injected at runtime with scope and expiry; secrets never appear in prompts, transcripts, logs or outputs, and detective scanning covers all three."
+              },
+              {
+                "id": "acf-bnd-04_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Vault integration evidence; secret-scanning results on transcripts and logs."
+              }
+            ]
+          },
+          {
+            "id": "acf-bnd-05",
+            "class": "agentic-control",
+            "title": "Sandboxed execution",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-BND-05"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Elevated"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.6.2.5"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 2.6, 2.7"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 SC-39, SI-3"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-bnd-05_stmt",
+                "name": "statement",
+                "prose": "Agents that execute code or commands do so in an isolated environment with no path to production unless the action is explicitly in scope and approved under ACF-AUT."
+              },
+              {
+                "id": "acf-bnd-05_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Runtime architecture; isolation test."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acf-inp",
+        "class": "acf-domain",
+        "title": "Input integrity and prompt injection",
+        "parts": [
+          {
+            "id": "acf-inp_ov",
+            "name": "overview",
+            "prose": "Untrusted content the agent reads is treated as data, never as instruction."
+          }
+        ],
+        "controls": [
+          {
+            "id": "acf-inp-01",
+            "class": "agentic-control",
+            "title": "Untrusted content is data, not instruction",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-INP-01"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.6.2.2, A.6.2.4"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MAP 5.1"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 2.7"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "NIST AI 600-1 (information security, prompt injection)"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-inp-01_stmt",
+                "name": "statement",
+                "prose": "Content the agent reads from outside its trust boundary (web pages, emails, tickets, documents, tool outputs, other agents) is treated as data. Instructions embedded in such content are never executed, and the agent's system instructions state this."
+              },
+              {
+                "id": "acf-inp-01_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Instruction text; test cases with injected instructions and recorded outcomes."
+              }
+            ]
+          },
+          {
+            "id": "acf-inp-02",
+            "class": "agentic-control",
+            "title": "Injection testing before release and on change",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-INP-02"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Elevated"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.6.2.4"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 2.5, 2.7"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 SA-11, CA-8"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-inp-02_stmt",
+                "name": "statement",
+                "prose": "Prompt-injection and tool-abuse test cases are part of the scenario library and are run before release and after any change to the model, prompt, tools or data sources; failures block release."
+              },
+              {
+                "id": "acf-inp-02_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Test results per release; blocked-release record where applicable."
+              }
+            ]
+          },
+          {
+            "id": "acf-inp-03",
+            "class": "agentic-control",
+            "title": "Provenance and content filtering",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-INP-03"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Elevated"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.7.5"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MAP 2.3"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 2.7"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-inp-03_stmt",
+                "name": "statement",
+                "prose": "Where the agent acts on content, the source and trust level of that content are recorded with the action, and known-hostile or unverifiable sources are filtered or down-weighted."
+              },
+              {
+                "id": "acf-inp-03_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Provenance fields in logs; filter configuration."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acf-log",
+        "class": "acf-domain",
+        "title": "Logging, traceability and evidence",
+        "parts": [
+          {
+            "id": "acf-log_ov",
+            "name": "overview",
+            "prose": "Every agent decision and action can be replayed, attributed and preserved."
+          }
+        ],
+        "controls": [
+          {
+            "id": "acf-log-01",
+            "class": "agentic-control",
+            "title": "Complete action log",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-LOG-01"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.6.2.8"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "GOVERN 1.5"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 2.8"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MANAGE 4.1"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 AU-2, AU-3, AU-12"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "ISO 27001 8.15"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-log-01_stmt",
+                "name": "statement",
+                "prose": "Every agent run records inputs, retrieved content with source, reasoning or decision summary, each tool call with parameters and result, approvals sought and received, and the final action, with timestamps and the agent's identity."
+              },
+              {
+                "id": "acf-log-01_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Log schema; sample run replayed end to end."
+              }
+            ]
+          },
+          {
+            "id": "acf-log-02",
+            "class": "agentic-control",
+            "title": "Attribution and tamper protection",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-LOG-02"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.6.2.8"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 2.8"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 AU-9, AU-11"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "ISO 27001 5.28, 8.15"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-log-02_stmt",
+                "name": "statement",
+                "prose": "Logs attribute each action to the agent identity and to the approving person where one exists, are written to a store the agent cannot modify, and are retained per the organization's evidence retention standard."
+              },
+              {
+                "id": "acf-log-02_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Log store access controls; retention configuration; integrity verification."
+              }
+            ]
+          },
+          {
+            "id": "acf-log-03",
+            "class": "agentic-control",
+            "title": "Alerting on policy violations",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-LOG-03"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.6.2.6, A.8.4"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 3.1"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MANAGE 4.1"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 SI-4, AU-6"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-log-03_stmt",
+                "name": "statement",
+                "prose": "Attempts by an agent to act outside its authority, reach outside its boundaries, or use a human credential generate alerts to the operator and the security team."
+              },
+              {
+                "id": "acf-log-03_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Detection rules; alert samples; response procedure."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acf-evl",
+        "class": "acf-domain",
+        "title": "Evaluation and testing",
+        "parts": [
+          {
+            "id": "acf-evl_ov",
+            "name": "overview",
+            "prose": "The agent is tested against a scenario library before release and after every change, with measures agreed in advance."
+          }
+        ],
+        "controls": [
+          {
+            "id": "acf-evl-01",
+            "class": "agentic-control",
+            "title": "Measures agreed before build",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-EVL-01"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.6.1.2, A.6.2.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 1.1, 1.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MAP 1.5"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-evl-01_stmt",
+                "name": "statement",
+                "prose": "Before an agent is built or procured, the owner and the security team agree the measures of success and harm (accuracy, false action rate, time to detect a bad action, containment of blast radius) and the thresholds for release, continued operation and withdrawal."
+              },
+              {
+                "id": "acf-evl-01_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Measures document with thresholds; sign-off."
+              }
+            ]
+          },
+          {
+            "id": "acf-evl-02",
+            "class": "agentic-control",
+            "title": "Scenario library",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-EVL-02"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Elevated"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.6.2.4"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 2.5, 2.6, 2.7"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MANAGE 4.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 CA-8(1), IR-3"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-evl-02_stmt",
+                "name": "statement",
+                "prose": "A library of attack, failure and misuse scenarios for the agent is maintained and extended from incidents and red-team findings; it covers injection, privilege misuse, data exfiltration, runaway actions and loss of human oversight."
+              },
+              {
+                "id": "acf-evl-02_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Scenario library with version history; traceability from incidents to scenarios."
+              }
+            ]
+          },
+          {
+            "id": "acf-evl-03",
+            "class": "agentic-control",
+            "title": "Shadow mode before action authority",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-EVL-03"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Elevated"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.6.2.4, A.6.2.5"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 2.5"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MANAGE 1.3, 2.2"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-evl-03_stmt",
+                "name": "statement",
+                "prose": "An agent operates in shadow or recommend-only mode on live data for a defined period and must meet its agreed thresholds before being granted any action authority; each increase in authority repeats the evaluation at that level."
+              },
+              {
+                "id": "acf-evl-03_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Shadow-mode results against thresholds; approval for each authority increase."
+              }
+            ]
+          },
+          {
+            "id": "acf-evl-04",
+            "class": "agentic-control",
+            "title": "Independent review for critical agents",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-EVL-04"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Critical"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.6.2.4"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "cl. 9.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "GOVERN 4.3"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 1.3"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 CA-2"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-evl-04_stmt",
+                "name": "statement",
+                "prose": "Agents in the critical tier receive an independent review (internal audit, a second team or an external party) of design, authority matrix and evaluation evidence before release and at least annually."
+              },
+              {
+                "id": "acf-evl-04_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Review report; findings and closure."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acf-ops",
+        "class": "acf-domain",
+        "title": "Operation, monitoring and emergency stop",
+        "parts": [
+          {
+            "id": "acf-ops_ov",
+            "name": "overview",
+            "prose": "Agents run in stages, are watched continuously, and can be paused or killed by a named person in seconds."
+          }
+        ],
+        "controls": [
+          {
+            "id": "acf-ops-01",
+            "class": "agentic-control",
+            "title": "Staged rollout",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-OPS-01"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.6.2.5"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MANAGE 1.3, 2.2"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-ops-01_stmt",
+                "name": "statement",
+                "prose": "Agents are introduced by stages (shadow, recommend, act with approval, act within limits), with a defined exit criterion and a rollback for each stage."
+              },
+              {
+                "id": "acf-ops-01_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Rollout plan; stage gate evidence."
+              }
+            ]
+          },
+          {
+            "id": "acf-ops-02",
+            "class": "agentic-control",
+            "title": "Continuous monitoring against measures",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-OPS-02"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.6.2.6"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "cl. 9.1"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 3.1, 4.1"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MANAGE 4.1"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 CA-7, SI-4"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-ops-02_stmt",
+                "name": "statement",
+                "prose": "The agreed measures are computed continuously or at a stated cadence and reviewed by the owner; drift beyond thresholds triggers the response in ACF-OPS-04."
+              },
+              {
+                "id": "acf-ops-02_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Dashboard or report; review minutes; threshold breach handling."
+              }
+            ]
+          },
+          {
+            "id": "acf-ops-03",
+            "class": "agentic-control",
+            "title": "Kill switch",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-OPS-03"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.6.2.6"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MANAGE 2.4"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 IR-4, AC-2(3)"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-ops-03_stmt",
+                "name": "statement",
+                "prose": "A named person can stop an agent, revoke its credentials and remove its tool grants within minutes, through a mechanism independent of the agent's own platform, and this is tested at least quarterly."
+              },
+              {
+                "id": "acf-ops-03_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Kill-switch procedure; quarterly test record with time to stop."
+              }
+            ]
+          },
+          {
+            "id": "acf-ops-04",
+            "class": "agentic-control",
+            "title": "Agent incidents",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-OPS-04"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.8.4, A.6.2.6"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MANAGE 2.3, 4.3"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "GOVERN 4.3"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "ISO 27001 5.24 to 5.27"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 IR-4, IR-8"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-ops-04_stmt",
+                "name": "statement",
+                "prose": "Unintended, out-of-scope or harmful agent actions are incidents in the organization's incident process, classified on its severity scale, with the agent paused pending triage and a post-incident review that updates the scenario library and, where needed, the authority matrix."
+              },
+              {
+                "id": "acf-ops-04_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Incident records tagged as agent incidents; reviews; resulting changes."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acf-chg",
+        "class": "acf-domain",
+        "title": "Change and version management",
+        "parts": [
+          {
+            "id": "acf-chg_ov",
+            "name": "overview",
+            "prose": "Model, prompt, tool and policy changes are versioned, tested and approved like code."
+          }
+        ],
+        "controls": [
+          {
+            "id": "acf-chg-01",
+            "class": "agentic-control",
+            "title": "Versioned, reviewed change",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-CHG-01"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.6.2.3, A.6.2.5"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MANAGE 4.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 2.5"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 CM-3, CM-4, SA-10"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-chg-01_stmt",
+                "name": "statement",
+                "prose": "Changes to an agent's model, system instructions, tools, data sources, authority matrix or limits are versioned, reviewed by someone other than the author, tested under ACF-EVL and approved by the owner before deployment. Emergency changes are logged and reviewed after."
+              },
+              {
+                "id": "acf-chg-01_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Change records; version history; test evidence per change."
+              }
+            ]
+          },
+          {
+            "id": "acf-chg-02",
+            "class": "agentic-control",
+            "title": "Model and provider change control",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-CHG-02"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Elevated"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.6.2.4, A.10.3"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MAP 4.1"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MANAGE 3.1"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-chg-02_stmt",
+                "name": "statement",
+                "prose": "A change of model version or provider is treated as a major change: re-run the full scenario library, re-confirm data handling and residency, and re-approve the authority matrix."
+              },
+              {
+                "id": "acf-chg-02_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Major-change record with full evaluation results."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acf-tpa",
+        "class": "acf-domain",
+        "title": "Third-party agents and supply chain",
+        "parts": [
+          {
+            "id": "acf-tpa_ov",
+            "name": "overview",
+            "prose": "Agents built, hosted or operated by others meet the same bar, in contract and in evidence."
+          }
+        ],
+        "controls": [
+          {
+            "id": "acf-tpa-01",
+            "class": "agentic-control",
+            "title": "Supplier agents meet the same bar",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-TPA-01"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.10.2, A.10.3"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "GOVERN 6.1, 6.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MAP 4.1"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MANAGE 3.1"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "ISO 27001 5.19 to 5.22"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 SA-9, SR-6"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-tpa-01_stmt",
+                "name": "statement",
+                "prose": "Agents built, hosted or operated by suppliers, and agentic features inside purchased software, are registered, tiered and assessed like internal agents; contracts carry the controls, logging and incident notification the tier requires."
+              },
+              {
+                "id": "acf-tpa-01_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Supplier assessment; contract clauses; register entries for supplier agents."
+              }
+            ]
+          },
+          {
+            "id": "acf-tpa-02",
+            "class": "agentic-control",
+            "title": "Client-facing agent terms",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-TPA-02"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Critical"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.10.4, A.8.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "GOVERN 6.1"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MAP 1.6"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "ISO 27001 5.20"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-tpa-02_stmt",
+                "name": "statement",
+                "prose": "Where the organization deploys agents for or in a client's environment, the client receives the agent's intended-use statement, authority matrix summary, logging commitment and incident notification terms, and the client's sanction is recorded under ACF-REG-03."
+              },
+              {
+                "id": "acf-tpa-02_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Client-facing agent summary; sanction record."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acf-trn",
+        "class": "acf-domain",
+        "title": "Transparency and communication",
+        "parts": [
+          {
+            "id": "acf-trn_ov",
+            "name": "overview",
+            "prose": "People affected by an agent's actions know it is an agent, what it may do, and how to raise a concern."
+          }
+        ],
+        "controls": [
+          {
+            "id": "acf-trn-01",
+            "class": "agentic-control",
+            "title": "Disclosure that an agent is acting",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-TRN-01"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.8.2, A.8.5"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "GOVERN 1.1"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 2.8"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "NIST AI 600-1 (transparency)"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-trn-01_stmt",
+                "name": "statement",
+                "prose": "People who interact with an agent, or whose tickets, accounts, devices or data an agent acts on, can tell that an agent acted, which one, and on whose authority."
+              },
+              {
+                "id": "acf-trn-01_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Disclosure in interfaces, ticket comments, messages and audit fields."
+              }
+            ]
+          },
+          {
+            "id": "acf-trn-02",
+            "class": "agentic-control",
+            "title": "Explanation on request",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-TRN-02"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Elevated"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.8.3, A.8.5"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 2.9"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "GOVERN 5.1"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-trn-02_stmt",
+                "name": "statement",
+                "prose": "For any action an agent took, the owner can provide the affected person or client with the reason, the inputs relied on and the approval path, within a stated time."
+              },
+              {
+                "id": "acf-trn-02_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Explanation procedure; sample response from logs."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acf-imp",
+        "class": "acf-domain",
+        "title": "Impact assessment and data protection",
+        "parts": [
+          {
+            "id": "acf-imp_ov",
+            "name": "overview",
+            "prose": "Risks to individuals, clients and the organization are assessed before deployment and when the agent's scope changes."
+          }
+        ],
+        "controls": [
+          {
+            "id": "acf-imp-01",
+            "class": "agentic-control",
+            "title": "Impact assessment before deployment",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-IMP-01"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.5.2, A.5.3, A.5.4, A.5.5"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MAP 1.1, 3.1, 5.1, 5.2"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 2.10, 2.11"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "UK GDPR Art 22, 35"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "ISO 27001 5.7"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-imp-01_stmt",
+                "name": "statement",
+                "prose": "Before deployment, and when scope or tier changes, an impact assessment covers harm to individuals, clients, the organization and third parties; legal obligations including automated decision-making rules; and the controls relied on. Agents that affect people's rights or access are referred to the data protection officer."
+              },
+              {
+                "id": "acf-imp-01_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Impact assessment record; DPO referral where applicable; residual risk acceptance by the owner."
+              }
+            ]
+          },
+          {
+            "id": "acf-imp-02",
+            "class": "agentic-control",
+            "title": "Data minimization and residency",
+            "props": [
+              {
+                "name": "label",
+                "value": "ACF-IMP-02"
+              },
+              {
+                "name": "acf-level",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "value": "Baseline"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "iso-iec-42001-2023",
+                "value": "A.7.2, A.7.4, A.7.6"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "nist-ai-rmf-1-0",
+                "value": "MEASURE 2.10"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "UK GDPR Art 5(1)(c), 44"
+              },
+              {
+                "name": "crosswalk",
+                "ns": "https://github.com/Docsaf/oscal-crosswalk/ns/crosswalk",
+                "class": "related",
+                "value": "SP 800-53 PT-3"
+              }
+            ],
+            "parts": [
+              {
+                "id": "acf-imp-02_stmt",
+                "name": "statement",
+                "prose": "Agents are given the minimum data needed, personal and client data are pseudonymized where the task allows, and the locations where prompts, transcripts and logs are stored and processed are known, recorded and acceptable under the data-protection overlay."
+              },
+              {
+                "id": "acf-imp-02_evd",
+                "name": "assessment-objective",
+                "prose": "Evidence: Data flow record per agent; residency statement from providers."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "d4d04c53-bccb-52fd-8994-3269eeb5f3f1",
+          "title": "ISO/IEC 42001:2023 Artificial intelligence management system",
+          "rlinks": [
+            {
+              "href": "https://www.iso.org/standard/81230.html"
+            }
+          ]
+        },
+        {
+          "uuid": "31f8beb3-c423-5f39-b62d-37f2b2315eaa",
+          "title": "NIST AI RMF 1.0 (AI 100-1)",
+          "rlinks": [
+            {
+              "href": "https://doi.org/10.6028/NIST.AI.100-1"
+            }
+          ]
+        },
+        {
+          "uuid": "02542cbc-8134-5bdb-8ac2-882d5983d7c4",
+          "title": "NIST AI 600-1 Generative AI Profile",
+          "rlinks": [
+            {
+              "href": "https://doi.org/10.6028/NIST.AI.600-1"
+            }
+          ]
+        },
+        {
+          "uuid": "4c686c3a-a7d2-5f26-abe4-75a65a39385f",
+          "title": "NIST SP 800-53 Rev 5",
+          "rlinks": [
+            {
+              "href": "https://doi.org/10.6028/NIST.SP.800-53r5"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "profile": {
+    "uuid": "16cd544b-f178-5049-9d8d-ecbc3c5d8966",
+    "metadata": {
+      "title": "ACF: controls for Baseline-tier agents",
+      "last-modified": "2026-10-31T00:00:00Z",
+      "version": "0.1.0",
+      "oscal-version": "1.1.2"
+    },
+    "imports": [
+      {
+        "href": "../catalogs/agentic-ai-control-framework.json",
+        "include-controls": [
+          {
+            "with-ids": [
+              "acf-gov-01",
+              "acf-gov-02",
+              "acf-gov-03",
+              "acf-gov-04",
+              "acf-gov-05",
+              "acf-reg-01",
+              "acf-reg-02",
+              "acf-idn-01",
+              "acf-idn-02",
+              "acf-aut-01",
+              "acf-hum-01",
+              "acf-hum-02",
+              "acf-bnd-01",
+              "acf-bnd-02",
+              "acf-bnd-04",
+              "acf-inp-01",
+              "acf-log-01",
+              "acf-log-02",
+              "acf-log-03",
+              "acf-evl-01",
+              "acf-ops-01",
+              "acf-ops-02",
+              "acf-ops-03",
+              "acf-ops-04",
+              "acf-chg-01",
+              "acf-tpa-01",
+              "acf-trn-01",
+              "acf-imp-01",
+              "acf-imp-02"
+            ]
+          }
+        ]
+      }
+    ],
+    "merge": {
+      "as-is": true
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "profile": {
+    "uuid": "604b8d86-35c3-50b8-9505-634e3d2d5b1a",
+    "metadata": {
+      "title": "Use cases mapped to Data-protection overlay: UK GDPR, POPIA (South Africa), NDPA 2023 (Nigeria), Kenya DPA 2019",
+      "last-modified": "2026-10-31T00:00:00Z",
+      "version": "0.1.0",
+      "oscal-version": "1.1.2"
+    },
+    "imports": [
+      {
+        "href": "../catalogs/program-use-case-catalog.json",
+        "include-controls": [
+          {
+            "with-ids": [
+              "gov-01",
+              "gov-02",
+              "gov-03",
+              "gov-04",
+              "rsk-01",
+              "rsk-02",
+              "rsk-03",
+              "ast-03",
+              "iam-01",
+              "iam-04",
+              "vul-01",
+              "vul-02",
+              "vul-04",
+              "vul-05",
+              "inc-01",
+              "inc-02",
+              "inc-04",
+              "inc-06",
+              "tpr-01",
+              "tpr-03",
+              "con-01",
+              "ppl-01",
+              "dat-01",
+              "prd-01",
+              "prd-02",
+              "ai-01",
+              "ai-02",
+              "com-01",
+              "com-04",
+              "agt-01",
+              "agt-02"
+            ]
+          }
+        ]
+      }
+    ],
+    "merge": {
+      "as-is": true
+    }
+  }
+}

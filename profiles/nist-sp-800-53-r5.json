@@ -1,0 +1,82 @@
+{
+  "profile": {
+    "uuid": "bcdca283-dd76-5f4d-a91e-e72053b643ff",
+    "metadata": {
+      "title": "Use cases mapped to NIST SP 800-53 Rev 5",
+      "last-modified": "2026-10-31T00:00:00Z",
+      "version": "0.1.0",
+      "oscal-version": "1.1.2"
+    },
+    "imports": [
+      {
+        "href": "../catalogs/program-use-case-catalog.json",
+        "include-controls": [
+          {
+            "with-ids": [
+              "gov-01",
+              "gov-02",
+              "gov-03",
+              "gov-04",
+              "rsk-01",
+              "rsk-02",
+              "rsk-03",
+              "ast-01",
+              "ast-02",
+              "ast-03",
+              "iam-01",
+              "iam-02",
+              "iam-03",
+              "iam-04",
+              "end-01",
+              "end-02",
+              "end-03",
+              "vul-01",
+              "vul-02",
+              "vul-03",
+              "vul-04",
+              "vul-05",
+              "det-01",
+              "det-02",
+              "det-03",
+              "inc-01",
+              "inc-02",
+              "inc-03",
+              "inc-04",
+              "inc-05",
+              "inc-06",
+              "tpr-01",
+              "tpr-02",
+              "tpr-03",
+              "con-01",
+              "ppl-01",
+              "ppl-02",
+              "ppl-03",
+              "dat-01",
+              "prd-01",
+              "prd-02",
+              "ai-01",
+              "ai-02",
+              "aud-01",
+              "aud-02",
+              "aud-03",
+              "aud-04",
+              "com-01",
+              "com-02",
+              "com-03",
+              "com-04",
+              "com-05",
+              "com-06",
+              "agt-01",
+              "agt-02",
+              "agt-03",
+              "agt-04"
+            ]
+          }
+        ]
+      }
+    ],
+    "merge": {
+      "as-is": true
+    }
+  }
+}

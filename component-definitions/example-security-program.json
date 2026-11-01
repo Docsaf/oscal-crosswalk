@@ -1,0 +1,656 @@
+{
+  "component-definition": {
+    "uuid": "243efb8c-48ba-52e1-a9ec-486ba97879d5",
+    "metadata": {
+      "title": "Example component definition: security program (template)",
+      "last-modified": "2026-10-31T00:00:00Z",
+      "version": "0.1.0",
+      "oscal-version": "1.1.2",
+      "remarks": "Template. Replace the example implementation statuses with your own. Status vocabulary: implemented, partial, planned, not-applicable."
+    },
+    "components": [
+      {
+        "uuid": "b91bc402-5c37-5955-a317-b1758e457330",
+        "type": "process",
+        "title": "Security program (example)",
+        "description": "An example organization's security program implementing the use-case catalog.",
+        "control-implementations": [
+          {
+            "uuid": "9fe79506-817d-51e5-87a7-211facddc030",
+            "source": "../catalogs/program-use-case-catalog.json",
+            "description": "Example statuses; every row is a placeholder.",
+            "implemented-requirements": [
+              {
+                "uuid": "84d7fd5b-8dd5-5092-a891-4679357c1582",
+                "control-id": "gov-01",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "772da8a6-5225-56a3-8bd2-2812d9d1bea4",
+                "control-id": "gov-02",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "80b5f1c3-5cc8-5fe8-94d6-9125ef016c20",
+                "control-id": "gov-03",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "a0fdad5a-4749-5f1d-9172-6c8866afdf57",
+                "control-id": "gov-04",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "6dafb1a8-5e2e-53c5-88d4-cd833b28a89a",
+                "control-id": "rsk-01",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "4473e5eb-8fb6-5a8b-ab59-1aef407693eb",
+                "control-id": "rsk-02",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "45f7a55e-77dc-5071-b26e-3c856f2dd700",
+                "control-id": "rsk-03",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "39216911-9b4f-57b0-9270-fc9d5793a8b7",
+                "control-id": "ast-01",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "5ca781f0-9883-5e1f-8849-4df7b6a13c7d",
+                "control-id": "ast-02",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "61a0f191-afcc-5c2c-bd3a-f13172b59bdc",
+                "control-id": "ast-03",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "ef16a507-2f5d-582d-ba7b-ff7ecc34a798",
+                "control-id": "iam-01",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "a48aa87e-0463-51d0-9659-9d3c5d60ba28",
+                "control-id": "iam-02",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "f61b3105-9300-5170-8b49-4eaa8263ddb7",
+                "control-id": "iam-03",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "c685c7e2-54ee-59b7-8f65-98dbb6dbdaf5",
+                "control-id": "iam-04",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "2fdb8ac9-0238-5426-99bf-bb42c2442fb5",
+                "control-id": "end-01",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "d78235ca-76f2-5ad6-aed7-ccab974965b8",
+                "control-id": "end-02",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "8fc47b9e-c142-51a1-ae61-224d0a5db57e",
+                "control-id": "end-03",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "0739bd8d-95f4-5ae6-b1d6-8c5b997d48e5",
+                "control-id": "vul-01",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "d5c2faf8-3319-5ea9-b9e5-4ffa0ab2261a",
+                "control-id": "vul-02",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "c7e5040f-b64d-584a-8232-b7aac725447f",
+                "control-id": "vul-03",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "ad9b35c4-74c0-59e9-8d70-1b5a713d9b0b",
+                "control-id": "vul-04",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "54c6e9fa-9b9c-5448-b7be-ee0d182e3851",
+                "control-id": "vul-05",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "64ae31ef-6134-52b2-8cf8-0b7b5b2f0a70",
+                "control-id": "det-01",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "17b2b7c2-3897-5317-a4f9-7e7245bd45d8",
+                "control-id": "det-02",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "7f52c4f8-27eb-5dac-8728-854ba2153f02",
+                "control-id": "det-03",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "0c3286ad-9ea0-51a7-a9c9-82105d7b7f7b",
+                "control-id": "inc-01",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "d95651a3-d3d1-503b-a10d-f43cc89343d5",
+                "control-id": "inc-02",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "096eb5b5-ac13-53f3-b40f-2a9bf64709fd",
+                "control-id": "inc-03",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "9ccbca58-edcc-579c-8627-6951cf5c16d7",
+                "control-id": "inc-04",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "b94d6dd2-d3cf-500f-9e19-4e3e16570567",
+                "control-id": "inc-05",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "80eef323-6fd2-506c-812f-ad5f8d4a32de",
+                "control-id": "inc-06",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "5dcdc032-5ed5-5a4b-811b-966aa88cd38b",
+                "control-id": "tpr-01",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "0622ff53-2712-5eb3-80f3-fcf625b7b24c",
+                "control-id": "tpr-02",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "b8b5c0d7-9b6c-526b-9117-516d6dd89fb3",
+                "control-id": "tpr-03",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "dd12a904-3fd4-56f0-99c7-2b63a4080a1d",
+                "control-id": "con-01",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "0e9eadea-024d-5355-af80-7f32487fb08c",
+                "control-id": "ppl-01",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "307f5b67-189c-5da9-b356-07aab7e45a30",
+                "control-id": "ppl-02",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "fb7c56da-3956-56fb-81cf-92b5304603a6",
+                "control-id": "ppl-03",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "7a3d4438-c59a-578e-aabb-e3b6be95621f",
+                "control-id": "dat-01",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "d476b119-fff9-5160-9c71-961e5eeb3c8c",
+                "control-id": "prd-01",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "90ee10bc-945d-5aa5-95d7-c682d2e27b13",
+                "control-id": "prd-02",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "034ccb76-afde-5606-b81d-7a68a5198905",
+                "control-id": "ai-01",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "fd5816b5-be2f-5cf9-94f3-53500ba4abb0",
+                "control-id": "ai-02",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "5e54dcb9-46ed-56b3-b9dd-6e7491defaa3",
+                "control-id": "aud-01",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "b11dc1da-c705-5574-b1a7-0750f32d78a7",
+                "control-id": "aud-02",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "7da5c96b-c590-5dc1-8caf-1e4f368ca81f",
+                "control-id": "aud-03",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "27515e1c-359f-57b6-9da1-459175e68243",
+                "control-id": "aud-04",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "62b3627d-fd50-5c2b-975e-85ba556f0b17",
+                "control-id": "com-01",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "b2d5a5da-9023-5f6b-9509-a22e623b1964",
+                "control-id": "com-02",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "cd058ce4-1ddf-5e53-9e78-ca0490c665e3",
+                "control-id": "com-03",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "141f1ab1-8da9-5cea-8fc1-afde8baab5f6",
+                "control-id": "com-04",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "82ecd158-ca36-5954-8364-b1413c8aed3f",
+                "control-id": "com-05",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "78a15311-e53c-5fef-b9d0-e49ee4b3def6",
+                "control-id": "com-06",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "3a076a75-e9b4-58f7-b81c-b58ebc74da3a",
+                "control-id": "agt-01",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "b025a095-aa19-5d68-abb5-7c3e05860adf",
+                "control-id": "agt-02",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "e2abd87e-5280-5a69-a4a6-40df0049c31e",
+                "control-id": "agt-03",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              },
+              {
+                "uuid": "12a807f7-cff8-54d4-b6f7-75ca1008d31f",
+                "control-id": "agt-04",
+                "description": "[Describe how the use case is operated, by whom, and where evidence lives.]",
+                "props": [
+                  {
+                    "name": "implementation-status",
+                    "value": "planned"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
