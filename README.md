@@ -91,3 +91,9 @@ The validator downloads the OSCAL 1.1.2 schemas on first run and uses the `regex
 Mapping data and documentation: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Scripts: MIT. Framework texts remain the property of their publishers and are referenced, not reproduced.
 
 Maintained by Dr. Safi Mojidi ([@Docsaf](https://github.com/Docsaf)). Version 0.1.0, 31 October 2026.
+
+## Learning with Hacking the Workforce
+
+Starter exercise for anyone heading into GRC: open `crosswalk/crosswalk.csv`, pick one control area, and write two sentences on how two frameworks (for example ISO 27001 and NIST CSF) describe it. Add it to your portfolio ([template and Lab 00 here](https://github.com/Docsaf/github-portfolio)).
+
+Part of [Hacking the Workforce](https://www.hackingtheworkforce.org) coaching and the ACCESS Granted path.
